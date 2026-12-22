@@ -1,9 +1,9 @@
 [
   {
-    "id_produto": "00015",
-    "nome": "TECLADO MECANICO",
-    "categoria": "ELETRONICOS",
-    "preco": "250.00",
-    "estoque": "00015"
+    "id_produto": "00016",
+    "nome": "Ar-condicionado",
+    "categoria": "Eletrodomésticos",
+    "preco": "3400.00",
+    "estoque": "00020"
   }
 ]
