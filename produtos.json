@@ -5,5 +5,12 @@
     "categoria": "Eletrodomésticos",
     "preco": "3400.00",
     "estoque": "00020"
+  },
+  {
+    "id_produto": "00017",
+    "nome": "Copo descartavel",
+    "categoria": "Descartaveis",
+    "preco": "5.00",
+    "estoque": "02000"
   }
 ]
