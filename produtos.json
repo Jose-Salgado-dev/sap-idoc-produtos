@@ -1,16 +1,9 @@
 [
   {
-    "id_produto": "00016",
-    "nome": "Ar-condicionado",
-    "categoria": "Eletrodomésticos",
-    "preco": "3400.00",
-    "estoque": "00020"
-  },
-  {
     "id_produto": "00017",
-    "nome": "Copo descartavel",
-    "categoria": "Descartaveis",
-    "preco": "5.00",
-    "estoque": "02000"
+    "nome": "Smart tv 4K Sansung",
+    "categoria": "Eletronicos",
+    "preco": "5700.00",
+    "estoque": "00100"
   }
 ]
